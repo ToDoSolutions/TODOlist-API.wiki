@@ -1,5 +1,7 @@
 # Welcome to the TODOlist-API wiki #
 
+Creo que lo mejor sería explicar en esta página un poco que es el proyecto y luego en otras los recursos.
+
 1. Task Resource
 
 <table style="width: 100%; text-align: center;">
