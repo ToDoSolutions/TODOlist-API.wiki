@@ -15,27 +15,27 @@ Creo que lo mejor sería explicar en esta página un poco que es el proyecto y l
     <td style="width: 100%; padding-top: 50px;">/tasks</td>
     <td style="width: 100%; padding-top: 50px;">Retorna todas las tareas que hay en la API.
 <ul>
-<li>Order: Ordena todas las tareas siguiendo el orden: título, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.
+<li><b>Order:</b> Ordena todas las tareas siguiendo el orden: título, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.
 </li>
-<li>Limit: Limita el número de las tareas que aparecerán tras una petición.
+<li><b>Limit:</b> Limita el número de las tareas que aparecerán tras una petición.
 </li>
-<li>Offset: Muestra todas las tareas a partir de un número determinado.
+<li><b>Offset:</b> Muestra todas las tareas a partir de un número determinado.
 </li>
-<li>Fields: Enseña de todas las tareas solamente los campos que se le especifique entre los siguientes: título, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.
+<li><b>Fields:</b> Enseña de todas las tareas solamente los campos que se le especifique entre los siguientes: título, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.
 </li>
-<li>Title: Muestra todas las tareas que coincidan con el título que se ponga.
+<li><b>Title:</b> Muestra todas las tareas que coincidan con el título que se ponga.
 </li>
-<li>Status: Retorna todas las tareas que tengan el estado que se haya asignado entre los siguientes: draft, in revision, in progress, cancelled, done.
+<li><b>Status:</b> Retorna todas las tareas que tengan el estado que se haya asignado entre los siguientes: draft, in revision, in progress, cancelled, done.
 </li>
-<li>StartDate: Enseña todas las tareas que compartan la fecha de comienzo que se ponga.
+<li><b>StartDate:</b> Enseña todas las tareas que compartan la fecha de comienzo que se ponga.
 </li>
-<li>FinishedDate: Enseña todas las tareas que compartan la fecha de finalización que se ponga.
+<li><b>FinishedDate:</b> Enseña todas las tareas que compartan la fecha de finalización que se ponga.
 </li>
-<li>Priority: Enseña todas las tareas que compartan la prioridad que se ponga.
+<li><b>Priority:</b> Enseña todas las tareas que compartan la prioridad que se ponga.
 </li>
-<li>Description: Enseña todas las tareas que compartan la descripción que se ponga.
+<li><b>Description:</b> Enseña todas las tareas que compartan la descripción que se ponga.
 </li>
-<li>Duration: Enseña todas las tareas que compartan la duración que se ponga.
+<li><b>Duration:</b> Enseña todas las tareas que compartan la duración que se ponga.
 </li>
 </ul>
 </td>
