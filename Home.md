@@ -67,11 +67,6 @@ Creo que lo mejor sería explicar en esta página un poco que es el proyecto y l
   </tr>
   <tr>
     <td style="width: 100%; padding-top: 50px;">PUT</td>
-    <td style="width: 100%; padding-top: 50px;">Más contenido</td>
-    <td style="width: 100%; padding-top: 50px;">Más contenido</td>
-  </tr>
-  <tr>
-    <td style="width: 100%; padding-top: 50px;">PUT</td>
     <td style="width: 100%; padding-top: 50px;">/users</td>
     <td style="width: 100%; padding-top: 50px;">Actualiza los atributos de un usuario específico. (Se debe incluir la id del usuario en JSON)</td>
   </tr>
