@@ -18,7 +18,13 @@ Creo que lo mejor sería explicar en esta página un poco que es el proyecto y l
   <tr>
     <td style="width: 100%; padding-top: 50px;">GET</td>
     <td style="width: 100%; padding-top: 50px;">/tasks/{taskId}</td>
-    <td style="width: 100%; padding-top: 50px;">Devuelve la tarea cuya id coincida con la solicitada.</td>
+    <td style="width: 100%; padding-top: 50px;">
+Devuelve la tarea cuya id coincida con la solicitada.
+<ul>
+<li>1</li>
+<li>1</li>
+</ul>
+</td>
   </tr>
   <tr>
     <td style="width: 100%; padding-top: 50px;">POST</td>
