@@ -47,23 +47,23 @@ Creo que lo mejor sería explicar en esta página un poco que es el proyecto y l
   </tr>
   <tr>
     <td style="width: 100%; padding-top: 50px;">GET</td>
-    <td style="width: 100%; padding-top: 50px;">Más contenido</td>
-    <td style="width: 100%; padding-top: 50px;">Más contenido</td>
+    <td style="width: 100%; padding-top: 50px;">/users</td>
+    <td style="width: 100%; padding-top: 50px;">Vista de todos los usuarios que hay en la API.</td>
   </tr>
   <tr>
     <td style="width: 100%; padding-top: 50px;">GET</td>
-    <td style="width: 100%; padding-top: 50px;">Más contenido</td>
-    <td style="width: 100%; padding-top: 50px;">Más contenido</td>
-  </tr>
-  <tr>
-    <td style="width: 100%; padding-top: 50px;">GET</td>
-    <td style="width: 100%; padding-top: 50px;">Más contenido</td>
-    <td style="width: 100%; padding-top: 50px;">Más contenido</td>
+    <td style="width: 100%; padding-top: 50px;">/users/{userId}</td>
+    <td style="width: 100%; padding-top: 50px;">Muestra el usuario cuya id coincida con la solicitada.</td>
   </tr>
   <tr>
     <td style="width: 100%; padding-top: 50px;">POST</td>
-    <td style="width: 100%; padding-top: 50px;">Más contenido</td>
-    <td style="width: 100%; padding-top: 50px;">Más contenido</td>
+    <td style="width: 100%; padding-top: 50px;">/users </td>
+    <td style="width: 100%; padding-top: 50px;">Almacena un nuevo usuario que se guardará en formato JSON junto con los usuarios ya añadidos. (No es necesario poner la id)</td>
+  </tr>
+  <tr>
+    <td style="width: 100%; padding-top: 50px;">POST</td>
+    <td style="width: 100%; padding-top: 50px;">/users/{userId}/{taskId}</td>
+    <td style="width: 100%; padding-top: 50px;">Asigna a un usuario del sistema una tarea específica que no tenía pendiente.</td>
   </tr>
   <tr>
     <td style="width: 100%; padding-top: 50px;">PUT</td>
@@ -72,12 +72,17 @@ Creo que lo mejor sería explicar en esta página un poco que es el proyecto y l
   </tr>
   <tr>
     <td style="width: 100%; padding-top: 50px;">PUT</td>
-    <td style="width: 100%; padding-top: 50px;">Más contenido</td>
-    <td style="width: 100%; padding-top: 50px;">Más contenido</td>
+    <td style="width: 100%; padding-top: 50px;">/users</td>
+    <td style="width: 100%; padding-top: 50px;">Actualiza los atributos de un usuario específico. (Se debe incluir la id del usuario en JSON)</td>
   </tr>
   <tr>
     <td style="width: 100%; padding-top: 50px;">DELETE</td>
-    <td style="width: 100%; padding-top: 50px;">Más contenido</td>
-    <td style="width: 100%; padding-top: 50px;">Más contenido</td>
+    <td style="width: 100%; padding-top: 50px;">/users/{userId}</td>
+    <td style="width: 100%; padding-top: 50px;">Elimina el usuario cuya id coincida con la solicitada.</td>
+  </tr>
+  <tr>
+    <td style="width: 100%; padding-top: 50px;">DELETE</td>
+    <td style="width: 100%; padding-top: 50px;">/users/{userId}/{taskId}</td>
+    <td style="width: 100%; padding-top: 50px;">Borra una tarea indicada por su id para un usuario determinado.</td>
   </tr>
 </table>
