@@ -21,7 +21,7 @@ TODOlist es una API cuya función es organizar las tareas diarias de un usuario 
 </li>
 <li><b>Offset:</b> Muestra todas las tareas a partir de un número determinado.
 </li>
-<li><b>Fields:</b> Enseña de todas las tareas solamente los campos que se le especifique entre los siguientes: título, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.
+<li><b>Fields:</b> Enseña de todas las tareas solamente los campos que se le especifique entre los siguientes: título, descripción, anotación, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.
 </li>
 <li><b>Title:</b> Muestra todas las tareas que coincidan con el título que se ponga.
 </li>
@@ -46,7 +46,7 @@ TODOlist es una API cuya función es organizar las tareas diarias de un usuario 
     <td style="width: 100%; padding-top: 50px;">
 Devuelve la tarea cuya id coincida con la solicitada.
 <ul>
-<li><b>Fields:</b> Enseña de la tarea solamente los campos que se le especifique entre los siguientes: título, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.</li>
+<li><b>Fields:</b> Enseña de la tarea solamente los campos que se le especifique entre los siguientes: título, descripción, anotación, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.</li>
 </ul>
 </td>
   </tr>
@@ -86,9 +86,9 @@ Devuelve la tarea cuya id coincida con la solicitada.
 </li>
 <li><b>Offset:</b> Muestra todas los usuarios a partir de un número determinado.
 </li>
-<li><b>FieldsUser:</b> Enseña de todas los usuarios solamente los campos que se le especifique entre los siguientes: título, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.
+<li><b>FieldsUser:</b> Enseña de todos los usuarios solamente los campos que se le especifique entre los siguientes: nombre, apellido, email, avatar, biografía, ubicación, tareas completadas.
 </li>
-<li><b>FieldsTask:</b> Enseña de todos los usuarios solamente los campos de las tareas que se le especifique entre los siguientes: título, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.
+<li><b>FieldsTask:</b> Enseña de todos los usuarios solamente los campos de las tareas que se le especifique entre los siguientes: título, descripción, anotación, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.
 </li>
 <li><b>Name:</b> Muestra todos los usuarios que coincidan con el nombre que se ponga.
 </li>
@@ -106,7 +106,14 @@ Devuelve la tarea cuya id coincida con la solicitada.
   <tr>
     <td style="width: 100%; padding-top: 50px;">GET</td>
     <td style="width: 100%; padding-top: 50px;">/users/{userId}</td>
-    <td style="width: 100%; padding-top: 50px;">Muestra el usuario cuya id coincida con la solicitada.</td>
+    <td style="width: 100%; padding-top: 50px;">Muestra el usuario cuya id coincida con la solicitada.
+<ul>
+<li><b>FieldsUser:</b> Enseña de un usuario solamente los campos que se le especifique entre los siguientes: nombre, apellido, email, avatar, biografía, ubicación, tareas completadas.
+</li>
+<li><b>FieldsTask:</b> Enseña de un usuario solamente los campos de las tareas que se le especifique entre los siguientes: título, descripción, anotación, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.
+</li>
+</ul>
+</td>
   </tr>
   <tr>
     <td style="width: 100%; padding-top: 50px;">POST</td>
