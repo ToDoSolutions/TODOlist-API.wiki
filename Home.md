@@ -1,6 +1,6 @@
 # Welcome to the TODOlist-API wiki #
 
-Creo que lo mejor sería explicar en esta página un poco que es el proyecto y luego en otras los recursos.
+TODOlist es una API cuya función es organizar las tareas diarias de un usuario normal y corriente como podrías ser tú. Posee varias operaciones útiles resumidas en las siguientes tablas:
 
 1. Task Resource
 
@@ -79,6 +79,28 @@ Devuelve la tarea cuya id coincida con la solicitada.
     <td style="width: 100%; padding-top: 50px;">GET</td>
     <td style="width: 100%; padding-top: 50px;">/users</td>
     <td style="width: 100%; padding-top: 50px;">Vista de todos los usuarios que hay en la API.</td>
+<ul>
+<li><b>Order:</b> Ordena todos los usuarios siguiendo el orden: título, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.
+</li>
+<li><b>Limit:</b> Limita el número de los usuarios que aparecerán tras una petición.
+</li>
+<li><b>Offset:</b> Muestra todas los usuarios a partir de un número determinado.
+</li>
+<li><b>FieldsUser:</b> Enseña de todas los usuarios solamente los campos que se le especifique entre los siguientes: título, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.
+</li>
+<li><b>FieldsTask:</b> Enseña de todos los usuarios solamente los campos de las tareas que se le especifique entre los siguientes: título, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.
+</li>
+<li><b>Name:</b> Muestra todos los usuarios que coincidan con el nombre que se ponga.
+</li>
+<li><b>Surname:</b> Muestra todos los usuarios que coincidan con el apellido que se ponga.
+</li>
+<li><b>Email:</b> Enseña todos los usuarios que coincidan con el email que se ponga.
+</li>
+<li><b>Location:</b> Enseña todos los usuarios que compartan la ubicación que se ponga.
+</li>
+<li><b>TaskCompleted:</b> Enseña todos los usuarios que compartan la el número de tareas completas que se ponga.
+</li>
+</ul>
   </tr>
   <tr>
     <td style="width: 100%; padding-top: 50px;">GET</td>
