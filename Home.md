@@ -78,7 +78,7 @@ Devuelve la tarea cuya id coincida con la solicitada.
   <tr>
     <td style="width: 100%; padding-top: 50px;">GET</td>
     <td style="width: 100%; padding-top: 50px;">/users</td>
-    <td style="width: 100%; padding-top: 50px;">Vista de todos los usuarios que hay en la API.</td>
+    <td style="width: 100%; padding-top: 50px;">Vista de todos los usuarios que hay en la API.
 <ul>
 <li><b>Order:</b> Ordena todos los usuarios siguiendo el orden: título, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.
 </li>
@@ -101,6 +101,7 @@ Devuelve la tarea cuya id coincida con la solicitada.
 <li><b>TaskCompleted:</b> Enseña todos los usuarios que compartan la el número de tareas completas que se ponga.
 </li>
 </ul>
+</td>
   </tr>
   <tr>
     <td style="width: 100%; padding-top: 50px;">GET</td>
