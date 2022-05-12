@@ -1,4 +1,4 @@
-# Welcome to the TODOlist-API wiki #
+# Bienvenidos a la wiki de TODOlist-API #
 
 TODOlist es una API cuya función es organizar las tareas diarias de un usuario normal y corriente como podrías ser tú. Posee varias operaciones útiles resumidas en las siguientes tablas:
 
