@@ -134,3 +134,50 @@ Devuelve la tarea cuya id coincida con la solicitada.
     <td style="width: 100%; padding-top: 50px;">Borra una tarea indicada por su id para un usuario determinado.</td>
   </tr>
 </table>
+
+1. GitHub Resource
+
+<table>
+  <tr>
+    <td style="width: 100%; padding-top: 50px;">GET</td>
+    <td style="width: 100%; padding-top: 50px;">/github/{account}/{repo}</td>
+    <td style="width: 100%; padding-top: 50px;">Obtiene una tarea de un usuario de GitHub.
+<ul>
+<li><b>Status:</b> Obtiene las tareas que tengan el estado indicado.
+</li>
+<li><b>FinishedDate:</b> Obtiene las tareas que tengan la fecha de finalización indicada.
+</li>
+<li><b>Priority:</b> Obtiene las tareas que tengan la prioridad indicada.
+</li>
+<li><b>Difficulty:</b> Obtiene las tareas que tengan la dificultad indicada.
+</li>
+</ul>
+</td>
+  </tr>
+<tr>
+    <td style="width: 100%; padding-top: 50px;">GET</td>
+    <td style="width: 100%; padding-top: 50px;">/github/{account}</td>
+    <td style="width: 100%; padding-top: 50px;">Retorna un usuario de GitHub.</td>
+  </tr>
+<tr>
+    <td style="width: 100%; padding-top: 50px;">POST</td>
+    <td style="width: 100%; padding-top: 50px;">/github/{account}/{repo}</td>
+    <td style="width: 100%; padding-top: 50px;">Añade una tarea a un usuario de GitHub.
+<ul>
+<li><b>Status:</b> Añade una tarea asignándole el estado indicado.
+</li>
+<li><b>FinishedDate:</b> Añade una tarea asignándole la fecha de finalización indicada.
+</li>
+<li><b>Priority:</b> Añade una tarea asignándole la prioridad indicada.
+</li>
+<li><b>Difficulty:</b> Añade una tarea asignándole la dificultad indicada.
+</li>
+</ul>
+</td>
+  </tr>
+<tr>
+    <td style="width: 100%; padding-top: 50px;">POST</td>
+    <td style="width: 100%; padding-top: 50px;">/github/{account}</td>
+    <td style="width: 100%; padding-top: 50px;">Añade un usuario de GitHub.</td>
+  </tr>
+</table>
