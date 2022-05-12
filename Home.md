@@ -46,7 +46,7 @@ TODOlist es una API cuya función es organizar las tareas diarias de un usuario 
     <td style="width: 100%; padding-top: 50px;">
 Devuelve la tarea cuya id coincida con la solicitada.
 <ul>
-<li>fields: </li>
+<li><b>Fields:</b> Enseña de la tarea solamente los campos que se le especifique entre los siguientes: título, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.</li>
 </ul>
 </td>
   </tr>
