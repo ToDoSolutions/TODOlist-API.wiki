@@ -15,27 +15,44 @@ TODOlist es una API cuya función es organizar las tareas diarias de un usuario 
     <td style="width: 100%; padding-top: 50px;">/tasks</td>
     <td style="width: 100%; padding-top: 50px;">Retorna todas las tareas que hay en la API.
 <ul>
-<li><b>Order:</b> Ordena todas las tareas siguiendo el orden: título, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.
+<li><b>order:</b> Ordena todas las tareas siguiendo el orden: título, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.
 </li>
-<li><b>Limit:</b> Limita el número de las tareas que aparecerán tras una petición.
+<li><b>limit:</b> Limita el número de las tareas que aparecerán tras una petición.
 </li>
-<li><b>Offset:</b> Muestra todas las tareas a partir de un número determinado.
+<li><b>offset:</b> Muestra todas las tareas a partir de un número determinado.
 </li>
-<li><b>Fields:</b> Enseña de todas las tareas solamente los campos que se le especifique entre los siguientes: título, descripción, anotación, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.
+<li><b>fields:</b> Enseña de todas las tareas solamente los campos que se le especifique entre los siguientes: título, descripción, anotación, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.
 </li>
-<li><b>Title:</b> Muestra todas las tareas que coincidan con el título que se ponga.
+<li><b>title:</b> Muestra todas las tareas que coincidan con el título que se ponga.
 </li>
-<li><b>Status:</b> Retorna todas las tareas que tengan el estado que se haya asignado entre los siguientes: draft, in revision, in progress, cancelled, done.
+<li><b>status:</b> Retorna todas las tareas que tengan el estado que se haya asignado entre los siguientes: draft, in revision, in progress, cancelled, done.
 </li>
-<li><b>StartDate:</b> Enseña todas las tareas que compartan la fecha de comienzo que se ponga.
+<li><b>startDate:</b> Enseña todas las tareas que compartan la fecha de comienzo que se ponga.
+<ol>
+<li><b>></b>:Devuelve aquellas que posteriores a la fecha indicada.</li>
+<li><b><</b>:Devuelve aquellas que sean anteriores a la fecha indicada.</li>
+<li><b>=</b>:Devuelve aquellas que sean iguales a la fecha indicada.</li>
+</ol>
+Se pueden combinar hasta dos operaciones de las anteriores dadas. 
 </li>
-<li><b>FinishedDate:</b> Enseña todas las tareas que compartan la fecha de finalización que se ponga.
+<li><b>finishedDate:</b> Enseña todas las tareas que compartan la fecha de finalización que se ponga.
+<ol>
+<li><b>></b>:Devuelve aquellas que posteriores a la fecha indicada.</li>
+<li><b><</b>:Devuelve aquellas que sean anteriores a la fecha indicada.</li>
+<li><b>=</b>:Devuelve aquellas que sean iguales a la fecha indicada.</li>
+</ol>
+Se pueden combinar hasta dos operaciones de las anteriores dadas. 
 </li>
-<li><b>Priority:</b> Enseña todas las tareas que compartan la prioridad que se ponga.
+<li><b>priority:</b> Enseña todas las tareas que compartan la prioridad que se ponga.
 </li>
-<li><b>Description:</b> Enseña todas las tareas que compartan la descripción que se ponga.
+<li><b>description:</b> Enseña todas las tareas que compartan la descripción que se ponga.
 </li>
-<li><b>Duration:</b> Enseña todas las tareas que compartan la duración que se ponga.
+<li><b>duration:</b> Enseña todas las tareas que compartan la duración que se ponga.
+<ol>
+<li><b>></b>:Devuelve aquellos que superen el número indicado.</li>
+<li><b><</b>:Devuelve aquellos que sean inferiores al número indicado.</li>
+<li><b>=</b>:Devuelve aquellos que sean iguales al número indicado.</li>
+</ol>
 </li>
 </ul>
 </td>
@@ -46,7 +63,7 @@ TODOlist es una API cuya función es organizar las tareas diarias de un usuario 
     <td style="width: 100%; padding-top: 50px;">
 Devuelve la tarea cuya id coincida con la solicitada.
 <ul>
-<li><b>Fields:</b> Enseña de la tarea solamente los campos que se le especifique entre los siguientes: título, descripción, anotación, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.</li>
+<li><b>fields:</b> Enseña de la tarea solamente los campos que se le especifique entre los siguientes: título, descripción, anotación, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.</li>
 </ul>
 </td>
   </tr>
@@ -67,7 +84,7 @@ Devuelve la tarea cuya id coincida con la solicitada.
   </tr>
 </table>
 
-1. User Resource
+2. User Resource
 
 <table style="width: 100%; text-align: center;">
   <tr>
@@ -80,25 +97,31 @@ Devuelve la tarea cuya id coincida con la solicitada.
     <td style="width: 100%; padding-top: 50px;">/users</td>
     <td style="width: 100%; padding-top: 50px;">Vista de todos los usuarios que hay en la API.
 <ul>
-<li><b>Order:</b> Ordena todos los usuarios siguiendo el orden: título, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.
+<li><b>order:</b> Ordena todos los usuarios siguiendo el orden: título, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.
 </li>
-<li><b>Limit:</b> Limita el número de los usuarios que aparecerán tras una petición.
+<li><b>limit:</b> Limita el número de los usuarios que aparecerán tras una petición.
 </li>
-<li><b>Offset:</b> Muestra todas los usuarios a partir de un número determinado.
+<li><b>offset:</b> Muestra todas los usuarios a partir de un número determinado.
 </li>
-<li><b>FieldsUser:</b> Enseña de todos los usuarios solamente los campos que se le especifique entre los siguientes: nombre, apellido, email, avatar, biografía, ubicación, tareas completadas.
+<li><b>fieldsUser:</b> Enseña de todos los usuarios solamente los campos que se le especifique entre los siguientes: nombre, apellido, email, avatar, biografía, ubicación, tareas completadas.
 </li>
-<li><b>FieldsTask:</b> Enseña de todos los usuarios solamente los campos de las tareas que se le especifique entre los siguientes: título, descripción, anotación, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.
+<li><b>fieldsTask:</b> Enseña de todos los usuarios solamente los campos de las tareas que se le especifique entre los siguientes: título, descripción, anotación, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.
 </li>
-<li><b>Name:</b> Muestra todos los usuarios que coincidan con el nombre que se ponga.
+<li><b>name:</b> Muestra todos los usuarios que coincidan con el nombre que se ponga.
 </li>
-<li><b>Surname:</b> Muestra todos los usuarios que coincidan con el apellido que se ponga.
+<li><b>surname:</b> Muestra todos los usuarios que coincidan con el apellido que se ponga.
 </li>
-<li><b>Email:</b> Enseña todos los usuarios que coincidan con el email que se ponga.
+<li><b>email:</b> Enseña todos los usuarios que coincidan con el email que se ponga.
 </li>
-<li><b>Location:</b> Enseña todos los usuarios que compartan la ubicación que se ponga.
+<li><b>location:</b> Enseña todos los usuarios que compartan la ubicación que se ponga.
 </li>
-<li><b>TaskCompleted:</b> Enseña todos los usuarios que compartan la el número de tareas completas que se ponga.
+<li><b>taskCompleted:</b> Realiza las siguientes funciones:
+<ol>
+<li><b>></b>:Devuelve aquellos que superen el número indicado.</li>
+<li><b><</b>:Devuelve aquellos que sean inferiores al número indicado.</li>
+<li><b>=</b>:Devuelve aquellos que sean iguales al número indicado.</li>
+</ol>
+Se pueden combinar hasta dos operaciones de las anteriores dadas. 
 </li>
 </ul>
 </td>
@@ -108,9 +131,9 @@ Devuelve la tarea cuya id coincida con la solicitada.
     <td style="width: 100%; padding-top: 50px;">/users/{userId}</td>
     <td style="width: 100%; padding-top: 50px;">Muestra el usuario cuya id coincida con la solicitada.
 <ul>
-<li><b>FieldsUser:</b> Enseña de un usuario solamente los campos que se le especifique entre los siguientes: nombre, apellido, email, avatar, biografía, ubicación, tareas completadas.
+<li><b>fieldsUser:</b> Enseña de un usuario solamente los campos que se le especifique entre los siguientes: nombre, apellido, email, avatar, biografía, ubicación, tareas completadas.
 </li>
-<li><b>FieldsTask:</b> Enseña de un usuario solamente los campos de las tareas que se le especifique entre los siguientes: título, descripción, anotación, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.
+<li><b>fieldsTask:</b> Enseña de un usuario solamente los campos de las tareas que se le especifique entre los siguientes: título, descripción, anotación, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.
 </li>
 </ul>
 </td>
@@ -142,7 +165,7 @@ Devuelve la tarea cuya id coincida con la solicitada.
   </tr>
 </table>
 
-1. GitHub Resource
+3. GitHub Resource
 
 <table>
   <tr>
@@ -152,11 +175,11 @@ Devuelve la tarea cuya id coincida con la solicitada.
 <ul>
 <li><b>Status:</b> Obtiene las tareas que tengan el estado indicado.
 </li>
-<li><b>FinishedDate:</b> Obtiene las tareas que tengan la fecha de finalización indicada.
+<li><b>finishedDate:</b> Obtiene las tareas que tengan la fecha de finalización indicada.
 </li>
-<li><b>Priority:</b> Obtiene las tareas que tengan la prioridad indicada.
+<li><b>priority:</b> Obtiene las tareas que tengan la prioridad indicada.
 </li>
-<li><b>Difficulty:</b> Obtiene las tareas que tengan la dificultad indicada.
+<li><b>difficulty:</b> Obtiene las tareas que tengan la dificultad indicada.
 </li>
 </ul>
 </td>
@@ -171,13 +194,13 @@ Devuelve la tarea cuya id coincida con la solicitada.
     <td style="width: 100%; padding-top: 50px;">/github/{account}/{repo}</td>
     <td style="width: 100%; padding-top: 50px;">Añade una tarea a un usuario de GitHub.
 <ul>
-<li><b>Status:</b> Añade una tarea asignándole el estado indicado.
+<li><b>status:</b> Añade una tarea asignándole el estado indicado.
 </li>
-<li><b>FinishedDate:</b> Añade una tarea asignándole la fecha de finalización indicada.
+<li><b>finishedDate:</b> Añade una tarea asignándole la fecha de finalización indicada.
 </li>
-<li><b>Priority:</b> Añade una tarea asignándole la prioridad indicada.
+<li><b>priority:</b> Añade una tarea asignándole la prioridad indicada.
 </li>
-<li><b>Difficulty:</b> Añade una tarea asignándole la dificultad indicada.
+<li><b>difficulty:</b> Añade una tarea asignándole la dificultad indicada.
 </li>
 </ul>
 </td>
