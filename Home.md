@@ -84,6 +84,7 @@ Devuelve la tarea cuya id coincida con la solicitada.
   </tr>
 </table>
 
+
 2. User Resource
 
 <table style="width: 100%; text-align: center;">
@@ -165,6 +166,7 @@ Se pueden combinar hasta dos operaciones de las anteriores dadas.
   </tr>
 </table>
 
+
 3. Group Resource
 
 <table style="width: 100%; text-align: center;">
@@ -211,6 +213,7 @@ Se pueden combinar hasta dos operaciones de las anteriores dadas.
     <td style="width: 100%; padding-top: 50px;">Borra un usuario indicado por su id para un grupo determinado.</td>
   </tr>
 </table>
+
 
 4. GitHub Resource
 
