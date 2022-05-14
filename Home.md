@@ -173,13 +173,13 @@ Se pueden combinar hasta dos operaciones de las anteriores dadas.
     <td style="width: 100%; padding-top: 50px;">/github/{account}/{repo}</td>
     <td style="width: 100%; padding-top: 50px;">Obtiene una tarea de un usuario de GitHub.
 <ul>
-<li><b>Status:</b> Obtiene las tareas que tengan el estado indicado.
+<li><b>status:</b> Añade una tarea asignándole el estado indicado.
 </li>
-<li><b>finishedDate:</b> Obtiene las tareas que tengan la fecha de finalización indicada.
+<li><b>finishedDate:</b> Añade una tarea asignándole la fecha de finalización indicada.
 </li>
-<li><b>priority:</b> Obtiene las tareas que tengan la prioridad indicada.
+<li><b>priority:</b> Añade una tarea asignándole la prioridad indicada.
 </li>
-<li><b>difficulty:</b> Obtiene las tareas que tengan la dificultad indicada.
+<li><b>difficulty:</b> Añade una tarea asignándole la dificultad indicada.
 </li>
 </ul>
 </td>
