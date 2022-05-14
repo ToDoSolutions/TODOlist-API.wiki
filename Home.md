@@ -1,4 +1,4 @@
-# Bienvenidos a la wiki de TODOlist-API #
+# Documentación de TODOlist-API #
 
 TODOlist es una API cuya función es organizar las tareas diarias de un usuario normal y corriente como podrías ser tú. Posee varias operaciones útiles resumidas en las siguientes tablas:
 
@@ -165,7 +165,54 @@ Se pueden combinar hasta dos operaciones de las anteriores dadas.
   </tr>
 </table>
 
-3. GitHub Resource
+3. Group Resource
+
+<table style="width: 100%; text-align: center;">
+  <tr>
+    <td style="width: 33%;"><i><b>HTTP</b></i></td>
+    <td style="width: 33%;"><i><b>URI</b></i></td>
+    <td style="width: 33%;"><i><b>Description</b></i></td>
+  </tr>
+  <tr>
+    <td style="width: 100%; padding-top: 50px;">GET</td>
+    <td style="width: 100%; padding-top: 50px;">/groups</td>
+    <td style="width: 100%; padding-top: 50px;">Vista de todos los grupos que hay en la API.
+</td>
+  </tr>
+  <tr>
+    <td style="width: 100%; padding-top: 50px;">GET</td>
+    <td style="width: 100%; padding-top: 50px;">/groups/</td>
+    <td style="width: 100%; padding-top: 50px;">Muestra el grupo cuya id coincida con la solicitada.
+</td>
+  </tr>
+  <tr>
+    <td style="width: 100%; padding-top: 50px;">POST</td>
+    <td style="width: 100%; padding-top: 50px;">/groups</td>
+    <td style="width: 100%; padding-top: 50px;">Almacena un nuevo grupo que se guardará en formato JSON junto con los usuarios ya añadidos. (No es necesario poner la id)</td>
+  </tr>
+  <tr>
+    <td style="width: 100%; padding-top: 50px;">POST</td>
+    <td style="width: 100%; padding-top: 50px;">/groups/{userId}</td>
+    <td style="width: 100%; padding-top: 50px;">Añade a un grupo del sistema un nuevo usuario específico.</td>
+  </tr>
+  <tr>
+    <td style="width: 100%; padding-top: 50px;">PUT</td>
+    <td style="width: 100%; padding-top: 50px;">/groups</td>
+    <td style="width: 100%; padding-top: 50px;">Actualiza los atributos de un grupo específico. (Se debe incluir la id del usuario en JSON)</td>
+  </tr>
+  <tr>
+    <td style="width: 100%; padding-top: 50px;">DELETE</td>
+    <td style="width: 100%; padding-top: 50px;">/groups</td>
+    <td style="width: 100%; padding-top: 50px;">Elimina el grupo cuya id coincida con la solicitada.</td>
+  </tr>
+  <tr>
+    <td style="width: 100%; padding-top: 50px;">DELETE</td>
+    <td style="width: 100%; padding-top: 50px;">/groups/{userId}</td>
+    <td style="width: 100%; padding-top: 50px;">Borra un usuario indicado por su id para un grupo determinado.</td>
+  </tr>
+</table>
+
+4. GitHub Resource
 
 <table>
   <tr>
