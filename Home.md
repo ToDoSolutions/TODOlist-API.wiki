@@ -167,7 +167,7 @@ Se pueden combinar hasta dos operaciones de las anteriores dadas.
 </table>
 
 
-3. Group Resource
+3. Group Resource (poco testeo y faltan cosas por añadir)
 
 <table style="width: 100%; text-align: center;">
   <tr>
@@ -183,7 +183,7 @@ Se pueden combinar hasta dos operaciones de las anteriores dadas.
   </tr>
   <tr>
     <td style="width: 100%; padding-top: 50px;">GET</td>
-    <td style="width: 100%; padding-top: 50px;">/groups/</td>
+    <td style="width: 100%; padding-top: 50px;">/groups/{groupId}{groupId}</td>
     <td style="width: 100%; padding-top: 50px;">Muestra el grupo cuya id coincida con la solicitada.
 </td>
   </tr>
@@ -194,7 +194,7 @@ Se pueden combinar hasta dos operaciones de las anteriores dadas.
   </tr>
   <tr>
     <td style="width: 100%; padding-top: 50px;">POST</td>
-    <td style="width: 100%; padding-top: 50px;">/groups/{userId}</td>
+    <td style="width: 100%; padding-top: 50px;">/groups/{groupId}/{userId}</td>
     <td style="width: 100%; padding-top: 50px;">Añade a un grupo del sistema un nuevo usuario específico.</td>
   </tr>
   <tr>
@@ -204,7 +204,7 @@ Se pueden combinar hasta dos operaciones de las anteriores dadas.
   </tr>
   <tr>
     <td style="width: 100%; padding-top: 50px;">DELETE</td>
-    <td style="width: 100%; padding-top: 50px;">/groups</td>
+    <td style="width: 100%; padding-top: 50px;">/groups/{groupId}</td>
     <td style="width: 100%; padding-top: 50px;">Elimina el grupo cuya id coincida con la solicitada.</td>
   </tr>
   <tr>
