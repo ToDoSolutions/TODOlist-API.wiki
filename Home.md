@@ -167,7 +167,7 @@ Se pueden combinar hasta dos operaciones de las anteriores dadas.
 </table>
 
 
-3. Group Resource (poco testeo y faltan cosas por añadir)
+3. Group Resource (poco testeo)
 
 <table style="width: 100%; text-align: center;">
   <tr>
@@ -198,6 +198,11 @@ Se pueden combinar hasta dos operaciones de las anteriores dadas.
     <td style="width: 100%; padding-top: 50px;">Añade a un grupo del sistema un nuevo usuario específico.</td>
   </tr>
   <tr>
+    <td style="width: 100%; padding-top: 50px;">POST</td>
+    <td style="width: 100%; padding-top: 50px;">/groups/{groupId}/{taskId}</td>
+    <td style="width: 100%; padding-top: 50px;">Añade a todos los usuarios de la organización la tarea indicada.</td>
+  </tr>
+  <tr>
     <td style="width: 100%; padding-top: 50px;">PUT</td>
     <td style="width: 100%; padding-top: 50px;">/groups</td>
     <td style="width: 100%; padding-top: 50px;">Actualiza los atributos de un grupo específico. (Se debe incluir la id del usuario en JSON)</td>
@@ -209,8 +214,13 @@ Se pueden combinar hasta dos operaciones de las anteriores dadas.
   </tr>
   <tr>
     <td style="width: 100%; padding-top: 50px;">DELETE</td>
-    <td style="width: 100%; padding-top: 50px;">/groups/{userId}</td>
+    <td style="width: 100%; padding-top: 50px;">/groups/{groupId}/{userId}</td>
     <td style="width: 100%; padding-top: 50px;">Borra un usuario indicado por su id para un grupo determinado.</td>
+  </tr>
+  <tr>
+    <td style="width: 100%; padding-top: 50px;">DELETE</td>
+    <td style="width: 100%; padding-top: 50px;">/groups/{groupId}/{taskId}</td>
+    <td style="width: 100%; padding-top: 50px;">Borra la tarea de todos los usuarios de la organización que tengan esa tarea.</td>
   </tr>
 </table>
 
