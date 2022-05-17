@@ -196,6 +196,8 @@ Se pueden combinar hasta dos operaciones de las anteriores dadas.
 </li>
 <li><b>description:</b> Muestra todos los usuarios que coincidan con la descripción que se ponga.
 </li>
+<li><b>numTasks:</b> Muestra todos los grupos que coincidan con el número de tareas que se ponga.
+</li>
 <li><b>createdDate:</b> Enseña todos los grupos que coincidan con la fecha de creación que se ponga.
 </li>
 </td>
