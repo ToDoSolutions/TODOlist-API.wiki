@@ -2,7 +2,7 @@
 
 TODOlist es una API cuya función es organizar las tareas diarias de un usuario normal y corriente como podrías ser tú. Posee varias operaciones útiles resumidas en las siguientes tablas:
 
-1. Task Resource
+1. Task Resource.
 
 <table style="width: 100%; text-align: center;">
   <tr>
@@ -85,7 +85,7 @@ Devuelve la tarea cuya id coincida con la solicitada.
 </table>
 
 
-2. User Resource
+2. User Resource.
 
 <table style="width: 100%; text-align: center;">
   <tr>
@@ -167,7 +167,7 @@ Se pueden combinar hasta dos operaciones de las anteriores dadas.
 </table>
 
 
-3. Group Resource (poco testeo)
+3. Group Resource.
 
 <table style="width: 100%; text-align: center;">
   <tr>
@@ -179,12 +179,37 @@ Se pueden combinar hasta dos operaciones de las anteriores dadas.
     <td style="width: 100%; padding-top: 50px;">GET</td>
     <td style="width: 100%; padding-top: 50px;">/groups</td>
     <td style="width: 100%; padding-top: 50px;">Vista de todos los grupos que hay en la API.
+<ul>
+<li><b>order:</b> Ordena todos los grupos siguiendo el orden: nombre, descripción, fecha de creación, usuarios, número de tareas.
+</li>
+<li><b>limit:</b> Limita el número de los grupos que aparecerán tras una petición.
+</li>
+<li><b>offset:</b> Muestra todas los grupos a partir de un número determinado.
+</li>
+<li><b>fieldsGroup:</b> Enseña de todos los grupos solamente los campos que se le especifique entre los siguientes: nombre, descripción, fecha de creación, usuarios, número de tareas.
+</li>
+<li><b>fieldsUser:</b> Enseña de todos los usuarios solamente los campos que se le especifique entre los siguientes: nombre, apellido, email, avatar, biografía, ubicación, tareas completadas.
+</li>
+<li><b>fieldsTask:</b> Enseña de todos los usuarios solamente los campos de las tareas que se le especifique entre los siguientes: título, descripción, anotación, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.
+</li>
+<li><b>name:</b> Muestra todos los grupos que coincidan con el nombre que se ponga.
+</li>
+<li><b>description:</b> Muestra todos los usuarios que coincidan con la descripción que se ponga.
+</li>
+<li><b>createdDate:</b> Enseña todos los grupos que coincidan con la fecha de creación que se ponga.
+</li>
 </td>
   </tr>
   <tr>
     <td style="width: 100%; padding-top: 50px;">GET</td>
-    <td style="width: 100%; padding-top: 50px;">/groups/{groupId}{groupId}</td>
+    <td style="width: 100%; padding-top: 50px;">/groups/{groupId}</td>
     <td style="width: 100%; padding-top: 50px;">Muestra el grupo cuya id coincida con la solicitada.
+<li><b>fieldsGroup:</b> Enseña de todos los grupos solamente los campos que se le especifique entre los siguientes: nombre, descripción, fecha de creación, usuarios, número de tareas.
+</li>
+<li><b>fieldsUser:</b> Enseña de todos los usuarios solamente los campos que se le especifique entre los siguientes: nombre, apellido, email, avatar, biografía, ubicación, tareas completadas.
+</li>
+<li><b>fieldsTask:</b> Enseña de todos los usuarios solamente los campos de las tareas que se le especifique entre los siguientes: título, descripción, anotación, estado, fecha de comienzo, fecha de finalización, prioridad, dificultad y duración.
+</li>
 </td>
   </tr>
   <tr>
@@ -200,7 +225,7 @@ Se pueden combinar hasta dos operaciones de las anteriores dadas.
   <tr>
     <td style="width: 100%; padding-top: 50px;">POST</td>
     <td style="width: 100%; padding-top: 50px;">/groups/{groupId}/{taskId}</td>
-    <td style="width: 100%; padding-top: 50px;">Añade a todos los usuarios de la organización la tarea indicada.</td>
+    <td style="width: 100%; padding-top: 50px;">Añade a un grupo del sistema una nueva tarea específica.</td>
   </tr>
   <tr>
     <td style="width: 100%; padding-top: 50px;">PUT</td>
@@ -225,7 +250,7 @@ Se pueden combinar hasta dos operaciones de las anteriores dadas.
 </table>
 
 
-4. GitHub Resource
+4. GitHub Resource.
 
 <table>
   <tr>
