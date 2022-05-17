@@ -45,7 +45,7 @@ Se pueden combinar hasta dos operaciones de las anteriores dadas.
 </li>
 <li><b>priority:</b> Enseña todas las tareas que compartan la prioridad que se ponga.
 </li>
-<li><b>description:</b> Enseña todas las tareas que compartan la descripción que se ponga.
+<li><b>difficulty:</b> Enseña todas las tareas que compartan la dificultad que se ponga.
 </li>
 <li><b>duration:</b> Enseña todas las tareas que compartan la duración que se ponga.
 <ol>
