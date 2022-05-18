@@ -27,7 +27,7 @@ TODOlist es una API cuya función es organizar las tareas diarias de un usuario 
 </li>
 <li><b>status:</b> Retorna todas las tareas que tengan el estado que se haya asignado entre los siguientes: draft, in revision, in progress, cancelled, done.
 </li>
-<li><b>startDate:</b> Enseña todas las tareas que compartan la fecha de comienzo que se ponga.
+<li><b>startDate:</b> Enseña todas las tareas que a partir del siguiente criterio.
 <ol>
 <li><b>></b>:Devuelve aquellas que posteriores a la fecha indicada.</li>
 <li><b><</b>:Devuelve aquellas que sean anteriores a la fecha indicada.</li>
@@ -35,7 +35,7 @@ TODOlist es una API cuya función es organizar las tareas diarias de un usuario 
 </ol>
 Se pueden combinar hasta dos operaciones de las anteriores dadas. 
 </li>
-<li><b>finishedDate:</b> Enseña todas las tareas que compartan la fecha de finalización que se ponga.
+<li><b>finishedDate:</b> Enseña todas las tareas a partir del siguiente criterio.
 <ol>
 <li><b>></b>:Devuelve aquellas que posteriores a la fecha indicada.</li>
 <li><b><</b>:Devuelve aquellas que sean anteriores a la fecha indicada.</li>
@@ -47,7 +47,7 @@ Se pueden combinar hasta dos operaciones de las anteriores dadas.
 </li>
 <li><b>difficulty:</b> Enseña todas las tareas que compartan la dificultad que se ponga.
 </li>
-<li><b>duration:</b> Enseña todas las tareas que compartan la duración que se ponga.
+<li><b>duration:</b> Enseña todas las tareas a partir del siguiente criterio.
 <ol>
 <li><b>></b>:Devuelve aquellos que superen el número indicado.</li>
 <li><b><</b>:Devuelve aquellos que sean inferiores al número indicado.</li>
@@ -196,14 +196,14 @@ Se pueden combinar hasta dos operaciones de las anteriores dadas.
 </li>
 <li><b>description:</b> Muestra todos los usuarios que coincidan con la descripción que se ponga.
 </li>
-<li><b>numTasks:</b> Muestra todos los grupos que coincidan con el número de tareas que se ponga.
+<li><b>numTasks:</b> Muestra todos los grupos a partir de los siguientes criterios.
 <ol>
 <li><b>></b>:Devuelve aquellos que superen el número indicado.</li>
 <li><b><</b>:Devuelve aquellos que sean inferiores al número indicado.</li>
 <li><b>=</b>:Devuelve aquellos que sean iguales al número indicado.</li>
 </ol>
 Se pueden combinar hasta dos operaciones de las anteriores dadas. 
-<li><b>createdDate:</b> Enseña todos los grupos que coincidan con la fecha de creación que se ponga.
+<li><b>createdDate:</b> Enseña todos los grupos a partir de los siguientes criterios.
 <ol>
 <li><b>></b>:Devuelve aquellas que posteriores a la fecha indicada.</li>
 <li><b><</b>:Devuelve aquellas que sean anteriores a la fecha indicada.</li>
@@ -308,3 +308,41 @@ Se pueden combinar hasta dos operaciones de las anteriores dadas.
     <td style="width: 100%; padding-top: 50px;">Añade un usuario de GitHub.</td>
   </tr>
 </table>
+
+Datos sobre la integración de la API de Pokémon con esta API.
+
+<table style="width: 100%; text-align: center;">
+  <tr>
+    <td style="width: 33%;"><i><b>HTTP</b></i></td>
+    <td style="width: 33%;"><i><b>URI</b></i></td>
+    <td style="width: 33%;"><i><b>Description</b></i></td>
+  </tr>
+  <tr>
+    <td style="width: 100%; padding-top: 50px;">GET</td>
+    <td style="width: 100%; padding-top: 50px;">/pokemon/{name}</td>
+    <td style="width: 100%; padding-top: 50px;">Obtiene una tarea relacionada con un pokémon específico que hay en la API.
+<ul>
+<li><b>status:</b> Devuelve las tareas con el pokémon según tengan el estado que se le pase.
+</li>
+<li><b>finishedDate:</b> Devuelve las tareas con el pokémon según coincidan con la fecha de finañización que se le pase.
+</li>
+<li><b>priority:</b> Devuelve las tareas con el pokémon según coincidan con la prioridad que se le pase.
+</li>
+</ul>
+</td>
+  </tr>
+  <tr>
+    <td style="width: 100%; padding-top: 50px;">POST</td>
+    <td style="width: 100%; padding-top: 50px;">/pokemon/{name}</td>
+    <td style="width: 100%; padding-top: 50px;">Crea una tarea relacionada con un pokémon determinado dado su nombre.
+<ul>
+<li><b>status:</b> Devuelve las tareas con el pokémon según tengan el estado que se le pase.
+</li>
+<li><b>finishedDate:</b> Devuelve las tareas con el pokémon según coincidan con la fecha de finañización que se le pase.
+</li>
+<li><b>priority:</b> Devuelve las tareas con el pokémon según coincidan con la prioridad que se le pase.
+</li>
+</ul>
+</td>
+  </tr>
+ </table> 
