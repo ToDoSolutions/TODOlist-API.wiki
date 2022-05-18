@@ -197,8 +197,18 @@ Se pueden combinar hasta dos operaciones de las anteriores dadas.
 <li><b>description:</b> Muestra todos los usuarios que coincidan con la descripción que se ponga.
 </li>
 <li><b>numTasks:</b> Muestra todos los grupos que coincidan con el número de tareas que se ponga.
-</li>
+<ol>
+<li><b>></b>:Devuelve aquellos que superen el número indicado.</li>
+<li><b><</b>:Devuelve aquellos que sean inferiores al número indicado.</li>
+<li><b>=</b>:Devuelve aquellos que sean iguales al número indicado.</li>
+</ol>
+Se pueden combinar hasta dos operaciones de las anteriores dadas. 
 <li><b>createdDate:</b> Enseña todos los grupos que coincidan con la fecha de creación que se ponga.
+<ol>
+<li><b>></b>:Devuelve aquellas que posteriores a la fecha indicada.</li>
+<li><b><</b>:Devuelve aquellas que sean anteriores a la fecha indicada.</li>
+<li><b>=</b>:Devuelve aquellas que sean iguales a la fecha indicada.</li>
+</ol>
 </li>
 </td>
   </tr>
