@@ -231,12 +231,12 @@ Se pueden combinar hasta dos operaciones de las anteriores dadas.
   </tr>
   <tr>
     <td style="width: 100%; padding-top: 50px;">POST</td>
-    <td style="width: 100%; padding-top: 50px;">/groups/{groupId}/{userId}</td>
+    <td style="width: 100%; padding-top: 50px;">/groups/{groupId}/user/{userId}</td>
     <td style="width: 100%; padding-top: 50px;">Añade a un grupo del sistema un nuevo usuario específico.</td>
   </tr>
   <tr>
     <td style="width: 100%; padding-top: 50px;">POST</td>
-    <td style="width: 100%; padding-top: 50px;">/groups/{groupId}/{taskId}</td>
+    <td style="width: 100%; padding-top: 50px;">/groups/{groupId}/task/{taskId}</td>
     <td style="width: 100%; padding-top: 50px;">Añade a un grupo del sistema una nueva tarea específica.</td>
   </tr>
   <tr>
@@ -251,12 +251,12 @@ Se pueden combinar hasta dos operaciones de las anteriores dadas.
   </tr>
   <tr>
     <td style="width: 100%; padding-top: 50px;">DELETE</td>
-    <td style="width: 100%; padding-top: 50px;">/groups/{groupId}/{userId}</td>
+    <td style="width: 100%; padding-top: 50px;">/groups/{groupId}/user/{userId}</td>
     <td style="width: 100%; padding-top: 50px;">Borra un usuario indicado por su id para un grupo determinado.</td>
   </tr>
   <tr>
     <td style="width: 100%; padding-top: 50px;">DELETE</td>
-    <td style="width: 100%; padding-top: 50px;">/groups/{groupId}/{taskId}</td>
+    <td style="width: 100%; padding-top: 50px;">/groups/{groupId}/task/{taskId}</td>
     <td style="width: 100%; padding-top: 50px;">Borra la tarea de todos los usuarios de la organización que tengan esa tarea.</td>
   </tr>
 </table>
@@ -324,7 +324,7 @@ Datos sobre la integración de la API de Pokémon con esta API.
 <ul>
 <li><b>status:</b> Devuelve las tareas con el pokémon según tengan el estado que se le pase.
 </li>
-<li><b>finishedDate:</b> Devuelve las tareas con el pokémon según coincidan con la fecha de finañización que se le pase.
+<li><b>finishedDate:</b> Devuelve las tareas con el pokémon según coincidan con la fecha de finalización que se le pase.
 </li>
 <li><b>priority:</b> Devuelve las tareas con el pokémon según coincidan con la prioridad que se le pase.
 </li>
